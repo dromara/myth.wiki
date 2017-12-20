@@ -1,4 +1,4 @@
-cd https://github.com/yu199195/myth/tree/master/myth-demo/myth-demo-motan
+*  #####  cd https://github.com/yu199195/myth/tree/master/myth-demo/myth-demo-motan
 
 *  #####  Modifiy application.yml on Indicator Item And Modifiy you jdbc url And choose you Message Oriented Middleware
    
