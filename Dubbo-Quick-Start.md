@@ -34,7 +34,7 @@
       #     value-deserializer: org.apache.kafka.common.serialization.ByteArrayDeserializer
       ```
 *  #####  Modifiy applicationContext.xml on Indicator Item And choose repositorySupport and modifiy it
-
+    * ### If you use database compensation , You have to create a new database  for example：myth
      ```xml
      <context:component-scan base-package="com.github.myth.*"/>
    <aop:aspectj-autoproxy expose-proxy="true"/>
